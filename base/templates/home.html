@@ -1,0 +1,28 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+
+<center>
+  <div class="container">
+
+    {% for i in data %}
+
+      <div class="box">
+
+      <img src="{{i.img}}" alt=""> <br> <br>
+      
+      {{i.title}} <br> <br>
+
+      <button ><a href="{% url 'read' i.id %}" class="btn">READ MORE</a></button><br>
+
+      </div>
+      
+
+    {% endfor %}
+    </div>
+    </center>
+    
+
+
+    {% endblock %}

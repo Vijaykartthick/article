@@ -1,0 +1,40 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block links %}
+<link rel="stylesheet" href="{% static 'css/news.css' %}">
+    {% endblock %}
+
+{% block content %} 
+<br><br> 
+<center>
+<h3 class="title">ALL ABOUT THE NEWS</h3>
+</center>
+
+<div class="container">
+
+    {% for i in data %}
+
+    <div class="card">
+
+        <img src="{{i.img}}" alt="">
+
+        <h3>{{i.title}}</h3>
+
+        <button>
+            <a href="{% url 'read' i.id %}">READ MORE</a>
+        </button>
+
+    </div><br><br><br><br><br>
+
+    {% endfor %} 
+
+</div>
+
+<br><br><br><br>
+
+
+
+
+   
+    {% endblock %}
